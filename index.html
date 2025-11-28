@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lista Interativa</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 30px;
+        }
+
+        #nova-tarefa {
+            padding: 8px;
+            width: 250px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        #adicionar-btn {
+            padding: 8px 15px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        #adicionar-btn:hover {
+            background-color: #45a049;
+        }
+
+        #lista-itens {
+            list-style: disc;
+            padding-left: 20px;
+            margin-top: 20px;
+        }
+
+        #lista-itens li {
+            padding: 5px 0;
+            border-bottom: 1px dotted #eee;
+            display: flex;
+            /* Permite alinhar o texto e o botão na mesma linha */
+            justify-content: space-between;
+            /* Empurra o botão para a direita */
+            align-items: center;
+        }
+
+        .botao-excluir {
+            background-color: #f44336;
+            /* Cor vermelha */
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 12px;
+            margin-left: 15px;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        .botao-excluir:hover {
+            background-color: #da190b;
+        }
+
+        #lista-itens li span {
+            flex-grow: 1;
+            /* Permite que o texto ocupe o espaço restante */
+        }
+    </style>
+    </style>
+</head>
+
+<body>
+    <h1>Minha Lista de Itens Interativa</h1>
+
+    <input type="text" id="nova-tarefa" placeholder="Digite um novo item..." />
+    <button id="adicionar-btn">Adicionar à Lista</button>
+
+    <hr>
+
+    <ul id="lista-itens">
+    </ul>
+
+    <script src="interativo.js"></script>
+</body>
+
+</html>
